@@ -1,0 +1,815 @@
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Personal 1-on-1 Coaching & Retention System
+    </div>
+
+    <h1>Speak Fluent, Natural English Without Overthinking Grammar</h1>
+
+    <p class="hero-sub">
+      A flexible, science-backed coaching system for busy adults. Eliminate
+      mental translation, retain vocabulary forever with spaced repetition, and
+      speak with effortless confidence in real conversations.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="btn-whatsapp" (click)="openWhatsApp()">
+        <span class="wa-icon">💬</span> Chat with Mahefasoa
+      </button>
+      <a routerLink="/decks" class="btn-secondary">Explore Study Decks</a>
+    </div>
+
+    <div class="hero-highlights">
+      <div class="highlight-item">
+        <span class="highlight-icon">🌐</span>
+        <span>Learned as a 3rd Language</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">⏰</span>
+        <span>Fits Busy Lifestyles</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">🧠</span>
+        <span>Spaced Repetition</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">🗣️</span>
+        <span>Zero-Grammar-Freeze</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- The 5 Frustrations Section -->
+<section class="problems-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Sound Familiar?</span>
+      <h2>Why Traditional English Lessons Keep You Stuck</h2>
+      <p class="subtitle">
+        If you can read English easily but struggle when it’s time to listen or
+        speak, you are not bad at languages. You’ve just been trained with the
+        wrong methods.
+      </p>
+    </div>
+
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="card-top">
+          <span class="problem-num">01</span>
+          <span class="problem-tag">The Subtitle Dilemma</span>
+        </div>
+        <h3>You understand when it's written, but lose track when listening</h3>
+        <p>
+          You follow movies with English subtitles and read emails without
+          trouble. But the moment a native speaker talks at normal speed without
+          captions, words blur together and you can’t catch what they said.
+        </p>
+      </div>
+
+      <div class="problem-card">
+        <div class="card-top">
+          <span class="problem-num">02</span>
+          <span class="problem-tag">The Mental Translator</span>
+        </div>
+        <h3>Translating word-for-word creates weird, unnatural sentences</h3>
+        <p>
+          You build every idea in your native tongue first, translate it into
+          English, and end up with awkward, robotic phrases that native speakers
+          find confusing or unnatural.
+        </p>
+      </div>
+
+      <div class="problem-card">
+        <div class="card-top">
+          <span class="problem-num">03</span>
+          <span class="problem-tag">The Grammar Freeze</span>
+        </div>
+        <h3>You calculate verb tenses in your head before speaking</h3>
+        <p>
+          You worry about making mistakes with prepositions and grammar rules.
+          While you’re busy analyzing the rule in your mind, the conversation
+          moves forward and you miss your chance to speak.
+        </p>
+      </div>
+
+      <div class="problem-card">
+        <div class="card-top">
+          <span class="problem-num">04</span>
+          <span class="problem-tag">The Leaky Memory</span>
+        </div>
+        <h3>You constantly forget words and their correct pronunciation</h3>
+        <p>
+          Memorization feels impossible when you have a full life. You learn a
+          new word today, struggle with how to pronounce it, and three days later
+          it has vanished completely from your memory.
+        </p>
+      </div>
+
+      <div class="problem-card featured">
+        <div class="card-top">
+          <span class="problem-num">05</span>
+          <span class="problem-tag">The Time Crunch</span>
+        </div>
+        <h3>You don't have time for rigid, 2-hour classroom schedules</h3>
+        <p>
+          Between your career, family, and daily responsibilities, sitting in a
+          classroom or grinding through boring textbooks for hours every night
+          just isn’t realistic.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Learning Goals / Pathways Section -->
+<section class="goals-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Your Starting Point</span>
+      <h2>What Is Your English Goal?</h2>
+      <p class="subtitle">
+        Everyone starts from a different place. Pick where you are right now, and
+        we will build your personalized path to real fluency.
+      </p>
+    </div>
+
+    <div class="goals-grid">
+      <!-- Goal 1 -->
+      <div class="goal-card" [class.selected-card]="selectedGoalId === 'beginner'" (click)="selectGoal('beginner')">
+        <div class="goal-header">
+          <span class="goal-icon">🌱</span>
+          <span class="goal-level">Ground Zero</span>
+        </div>
+        <h3>Complete Beginner</h3>
+        <p class="goal-quote">"I only know a few words like 'Hello' or 'I love you', but nothing else."</p>
+        <div class="goal-plan">
+          <strong>The Plan:</strong> Start from scratch with the essential 500 spoken words, alphabet sounds, and simple sentence patterns so you can speak without fear from day one.
+        </div>
+        <button class="goal-btn">View Course & Free Day 1 →</button>
+      </div>
+
+      <!-- Goal 2 -->
+      <div class="goal-card" [class.selected-card]="selectedGoalId === 'restarter'" (click)="selectGoal('restarter')">
+        <div class="goal-header">
+          <span class="goal-icon">🔄</span>
+          <span class="goal-level">The Restarter</span>
+        </div>
+        <h3>False Beginner</h3>
+        <p class="goal-quote">"I studied English years ago in school, but I forgot almost everything."</p>
+        <div class="goal-plan">
+          <strong>The Plan:</strong> Reactivate your passive memory rapidly with spaced repetition. Clear out the rust and turn forgotten knowledge into active speaking in weeks.
+        </div>
+        <button class="goal-btn">View Course & Free Day 1 →</button>
+      </div>
+
+      <!-- Goal 3 -->
+      <div class="goal-card" [class.selected-card]="selectedGoalId === 'pronunciation'" (click)="selectGoal('pronunciation')">
+        <div class="goal-header">
+          <span class="goal-icon">🗣️</span>
+          <span class="goal-level">Clarity & Ear</span>
+        </div>
+        <h3>Pronunciation & Sounds</h3>
+        <p class="goal-quote">"I understand grammar, but people struggle to understand my accent."</p>
+        <div class="goal-plan">
+          <strong>The Plan:</strong> Target mouth mechanics, connected speech, and rhythm training so you sound clear, natural, and understand fast native speech effortlessly.
+        </div>
+        <button class="goal-btn">View Course & Free Day 1 →</button>
+      </div>
+
+      <!-- Goal 4 -->
+      <div class="goal-card" [class.selected-card]="selectedGoalId === 'fluency'" (click)="selectGoal('fluency')">
+        <div class="goal-header">
+          <span class="goal-icon">⚡</span>
+          <span class="goal-level">Spoken Reflex</span>
+        </div>
+        <h3>Conversational Fluency</h3>
+        <p class="goal-quote">"I want to stop searching for words and speak smoothly without long pauses."</p>
+        <div class="goal-plan">
+          <strong>The Plan:</strong> Replace mental translation with instinctive conversational frames, expand your active vocabulary, and train real-time response drills.
+        </div>
+        <button class="goal-btn">View Course & Free Day 1 →</button>
+      </div>
+
+      <!-- Goal 5 (Featured / Career) -->
+      <div class="goal-card featured-goal" [class.selected-card]="selectedGoalId === 'specific'" (click)="selectGoal('specific')">
+        <div class="goal-header">
+          <span class="goal-icon">🩺</span>
+          <span class="goal-level">Career & Professional</span>
+        </div>
+        <h3>Specific Purposes (Medical, Tech, Business)</h3>
+        <p class="goal-quote">"I need English for my specific profession, clients, or medical practice."</p>
+        <div class="goal-plan">
+          <strong>The Plan:</strong> Master specialized terminology, client communication, and professional phrasing.
+          <span class="prereq-note">💡 Includes our Pronunciation Foundation as a prerequisite so colleagues and patients understand your terms on the first try.</span>
+        </div>
+        <button class="goal-btn">View Course & Free Day 1 →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Course Detailed Information & Day 1 Free Trial Section -->
+<section class="course-detail-section" id="course-detail">
+  <div class="container">
+    <div class="course-detail-header">
+      <span class="section-tag">Detailed Course Breakdown</span>
+      <h2>What You Will Experience in This Course</h2>
+      <p class="section-lead">
+        Transparent pricing, structured week-by-week curriculum, and zero payment required on Day 1.
+      </p>
+
+      <!-- Interactive Goal Selector Pills -->
+      <div class="goal-switcher">
+        <button
+          type="button"
+          class="goal-pill"
+          [class.active]="selectedGoalId === 'beginner'"
+          (click)="selectGoal('beginner')"
+        >
+          <span>🌱</span> Ground Zero
+        </button>
+        <button
+          type="button"
+          class="goal-pill"
+          [class.active]="selectedGoalId === 'restarter'"
+          (click)="selectGoal('restarter')"
+        >
+          <span>🔄</span> Restarter
+        </button>
+        <button
+          type="button"
+          class="goal-pill"
+          [class.active]="selectedGoalId === 'pronunciation'"
+          (click)="selectGoal('pronunciation')"
+        >
+          <span>🗣️</span> Pronunciation & Ear
+        </button>
+        <button
+          type="button"
+          class="goal-pill"
+          [class.active]="selectedGoalId === 'fluency'"
+          (click)="selectGoal('fluency')"
+        >
+          <span>⚡</span> Spoken Fluency
+        </button>
+        <button
+          type="button"
+          class="goal-pill"
+          [class.active]="selectedGoalId === 'specific'"
+          (click)="selectGoal('specific')"
+        >
+          <span>🩺</span> Career & Pro
+        </button>
+      </div>
+    </div>
+
+    <div class="course-overview-card">
+      <div class="course-intro-banner">
+        <div class="course-badge-row">
+          <span class="course-badge">{{ currentCourse.badge }}</span>
+          <span class="course-duration">⏱ {{ currentCourse.duration }}</span>
+        </div>
+        <h3 class="course-main-title">{{ currentCourse.icon }} {{ currentCourse.title }}</h3>
+        <p class="course-tagline">{{ currentCourse.tagline }}</p>
+
+        <div class="course-transformation-box">
+          <div class="trans-label">🎯 Target Transformation</div>
+          <div class="trans-text">{{ currentCourse.outcome }}</div>
+        </div>
+      </div>
+
+      <div class="course-detail-grid">
+        <!-- Left Column: Syllabus & Curriculum -->
+        <div class="curriculum-col">
+          <div class="col-heading">
+            <span class="col-icon">📚</span>
+            <h4>What's Inside This Course (4-Week Roadmap)</h4>
+          </div>
+          <p class="curriculum-sub">
+            Each week has a clear focus. You practice in bite-sized 15-minute daily audio drills that fit your busy schedule.
+          </p>
+
+          <div class="syllabus-timeline">
+            <div
+              class="timeline-item"
+              *ngFor="let item of currentCourse.curriculum; let i = index"
+            >
+              <div class="timeline-marker">{{ item.week }}</div>
+              <div class="timeline-content">
+                <h5>{{ item.title }}</h5>
+                <p>{{ item.description }}</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="included-features">
+            <h5>Everything Included in This Program:</h5>
+            <ul class="features-list">
+              <li *ngFor="let feat of currentCourse.features">
+                <span class="feat-check">✓</span>
+                <span>{{ feat }}</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Column: Transparent Pricing & Day 1 Free Form -->
+        <div class="action-col">
+          <!-- Pricing Card -->
+          <div class="pricing-card">
+            <div class="pricing-top">
+              <span class="price-label">Transparent Program Price</span>
+              <div class="price-amount">
+                <span class="amount">{{ currentCourse.price }}</span>
+              </div>
+              <span class="price-sub">{{ currentCourse.priceSub }}</span>
+            </div>
+
+            <!-- Zero Upfront Notice -->
+            <div class="free-day-banner">
+              <div class="banner-badge">🎁 Zero Payment Today</div>
+              <p>
+                <strong>Day 1 is 100% Free.</strong> Test your first lesson, get your device's flashcard deck, and send your first voice note. Pay only if you want to continue.
+              </p>
+            </div>
+
+            <!-- Registration Form -->
+            <form class="day-one-form" (ngSubmit)="startDayOneWhatsApp()">
+              <div class="form-title">
+                <h5>Start Day 1 Free</h5>
+                <span>Enter your details below to activate Day 1 access:</span>
+              </div>
+
+              <div class="name-row">
+                <div class="form-group">
+                  <label for="reg-first-name">First Name <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="reg-first-name"
+                    name="firstName"
+                    [(ngModel)]="firstName"
+                    placeholder="e.g. Jean"
+                    required
+                  />
+                  <span
+                    class="field-error"
+                    *ngIf="formSubmittedAttempt && !firstName.trim()"
+                  >
+                    First name required
+                  </span>
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-last-name">Last Name <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="reg-last-name"
+                    name="lastName"
+                    [(ngModel)]="lastName"
+                    placeholder="e.g. Rakoto"
+                    required
+                  />
+                  <span
+                    class="field-error"
+                    *ngIf="formSubmittedAttempt && !lastName.trim()"
+                  >
+                    Last name required
+                  </span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-email">Valid Email Address <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="reg-email"
+                  name="email"
+                  [(ngModel)]="email"
+                  placeholder="name@example.com"
+                  required
+                />
+                <span
+                  class="field-error"
+                  *ngIf="formSubmittedAttempt && !isEmailValid()"
+                >
+                  Please enter a valid working email
+                </span>
+                <span class="field-hint" *ngIf="!formSubmittedAttempt || isEmailValid()">
+                  Used to verify your student account and track flashcard progress.
+                </span>
+              </div>
+
+              <!-- Device Selection -->
+              <div class="form-group device-selection">
+                <label>What device will you use for daily practice? <span class="req">*</span></label>
+                <p class="device-help">
+                  We configure your Anki flashcard deck and video tutorial specifically for your screen.
+                </p>
+
+                <div class="device-grid">
+                  <button
+                    type="button"
+                    class="device-btn"
+                    [class.selected]="device === 'android'"
+                    (click)="setDevice('android')"
+                  >
+                    <span class="dev-icon">🤖</span>
+                    <span class="dev-name">Android</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="device-btn"
+                    [class.selected]="device === 'iphone'"
+                    (click)="setDevice('iphone')"
+                  >
+                    <span class="dev-icon">📱</span>
+                    <span class="dev-name">iPhone</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="device-btn"
+                    [class.selected]="device === 'windows'"
+                    (click)="setDevice('windows')"
+                  >
+                    <span class="dev-icon">💻</span>
+                    <span class="dev-name">Windows PC</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="device-btn"
+                    [class.selected]="device === 'mac'"
+                    (click)="setDevice('mac')"
+                  >
+                    <span class="dev-icon">🍎</span>
+                    <span class="dev-name">MacBook</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Message preview summary -->
+              <div class="prefilled-summary">
+                <span class="preview-badge">Instant WhatsApp Dispatch:</span>
+                <p>
+                  "START_TRIAL • <strong>{{ currentCourse.title }}</strong> • Device: <strong>{{ getDeviceLabel() }}</strong><span *ngIf="firstName"> • {{ firstName }} {{ lastName }}</span>"
+                </p>
+              </div>
+
+              <button type="submit" class="btn-start-day-one">
+                <span class="btn-icon">🚀</span>
+                <span>Claim Day 1 Free via WhatsApp</span>
+              </button>
+
+              <div class="form-guarantees">
+                <span>🔒 Zero payment upfront</span>
+                <span>⚡ Instant Day 1 deck & tutorial</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- The Guide / Story & Credentials Section -->
+<section class="story-section">
+  <div class="container">
+    <div class="story-header">
+      <span class="section-tag">Meet Your Coach</span>
+      <h2>"I Realized Everything Traditional Schools Teach About English Is Bullshit."</h2>
+      <p class="story-lead">
+        No sugarcoating. No outdated grammar drills. English is actually my <strong>3rd language</strong>,
+        so I know every single struggle you face firsthand. Today, native speakers can't even tell
+        where in the United States I come from—even though I’ve never lived there. I’m here to give you
+        the honest, science-backed roadmap to achieve the same natural fluency.
+      </p>
+    </div>
+
+    <div class="story-grid">
+      <div class="story-card">
+        <div class="story-card-number">01</div>
+        <h3>English Is My 3rd Language</h3>
+        <p>
+          I wasn't born in an English-speaking country. English is my third language,
+          and I got obsessed with it when I was 11. I lived through the exact same
+          frustrations you feel: the awkward mental translations, forgetting vocabulary,
+          and being scared to open my mouth. After high school, I committed completely and
+          became an <strong>English Major</strong>.
+        </p>
+      </div>
+
+      <div class="story-card">
+        <div class="story-card-number">02</div>
+        <h3>The University Wake-Up Call</h3>
+        <p>
+          Diving deep into real linguistics and phonetics changed everything. I studied
+          American, British, and global variants. Today, Americans assume I grew up in
+          the US because <strong>I cracked the code on mouth mechanics and connected speech</strong>.
+          If you skip pronunciation, you will always struggle to understand and speak.
+        </p>
+      </div>
+
+      <div class="story-card">
+        <div class="story-card-number">03</div>
+        <h3>Watching Traditional Academies Fail</h3>
+        <p>
+          When I became a teacher at private schools, I witnessed the exact same
+          tragedy every week: students memorized lists for tests, forgot
+          everything 3 days later, had poor pronunciation, couldn't understand
+          listening exercises, and froze up translating every word in their
+          heads.
+        </p>
+      </div>
+
+      <div class="story-card">
+        <div class="story-card-number">04</div>
+        <h3>Building English With Mahefasoa</h3>
+        <p>
+          I refused to keep teaching a broken system. I devoured books on memory
+          science and language acquisition, and built a method centered on
+          <strong>spaced repetition, phonetic mouth mechanics, and spoken reflex</strong>.
+          Students who spent years failing at other schools came to me and finally
+          broke through.
+        </p>
+      </div>
+    </div>
+
+    <!-- Credentials & Trust Bar -->
+    <div class="credentials-bar">
+      <div class="cred-item">
+        <span class="cred-icon">🌐</span>
+        <div class="cred-text">
+          <strong>English as a 3rd Language</strong>
+          <span>Walked the exact path from zero to native-level speech</span>
+        </div>
+      </div>
+
+      <div class="cred-item">
+        <span class="cred-icon">🎓</span>
+        <div class="cred-text">
+          <strong>Bachelor's Degree in English</strong>
+          <span>Formal linguistic training, not internet gimmicks</span>
+        </div>
+      </div>
+
+      <div class="cred-item">
+        <span class="cred-icon">🗣️</span>
+        <div class="cred-text">
+          <strong>Phonetics & Accent Mastery</strong>
+          <span>Mastery in American, British & connected speech</span>
+        </div>
+      </div>
+
+      <div class="cred-item">
+        <span class="cred-icon">🧠</span>
+        <div class="cred-text">
+          <strong>Cognitive Memory System</strong>
+          <span>Spaced repetition so words stay locked in memory</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- The Method Section -->
+<section class="solution-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">The Method</span>
+      <h2>How My Teaching Actually Works</h2>
+      <p class="subtitle">
+        No robotic language apps. No endless grammar tests. Here is the step-by-step
+        science behind how we rewire your brain to speak and understand natural English.
+      </p>
+    </div>
+
+    <div class="method-grid">
+      <!-- Method 1 -->
+      <div class="method-card">
+        <div class="method-top">
+          <span class="method-num">01</span>
+          <span class="method-badge">Direct Human Feedback</span>
+        </div>
+        <div class="method-icon">🗣️</div>
+        <h3>Sound & Pronunciation First</h3>
+        <p>
+          Before you even attempt to pronounce words, we train the core phonetic sounds
+          of English. If you can’t distinguish between words like <em>"sleep"</em> and
+          <em>"slip"</em>, you will always struggle to understand and be understood.
+        </p>
+        <div class="method-highlight">
+          <strong>No AI Gimmicks:</strong> You won't be corrected by a computer. I personally
+          listen to your voice notes and coach your mouth mechanics until your pronunciation is spot-on.
+        </div>
+      </div>
+
+      <!-- Method 2 -->
+      <div class="method-card">
+        <div class="method-top">
+          <span class="method-num">02</span>
+          <span class="method-badge">Zero Mental Translation</span>
+        </div>
+        <div class="method-icon">🖼️</div>
+        <h3>Visual Vocabulary Association</h3>
+        <p>
+          Translating words in your head causes slow, hesitant speech. When you see an
+          apple, your brain shouldn't translate from your native language first.
+          We use direct image-to-sound connections for high-frequency daily words,
+          training your brain to think directly in English.
+        </p>
+        <div class="method-highlight">
+          <strong>Direct Concept Mapping:</strong> High-frequency words linked to visual context
+          so words pop into your mind instantly.
+        </div>
+      </div>
+
+      <!-- Method 3 -->
+      <div class="method-card">
+        <div class="method-top">
+          <span class="method-num">03</span>
+          <span class="method-badge">Natural Grammar</span>
+        </div>
+        <div class="method-icon">⚡</div>
+        <h3>Grammar Through Contractions & Sentences</h3>
+        <p>
+          Native speakers don’t speak slowly or like grammar books. They use natural
+          contractions (<em>"gonna"</em>, <em>"wanna"</em>, <em>"should've"</em>) and connected speech.
+          We grasp the core grammar concept, then absorb it naturally through real sentences
+          until speaking feels instinctive.
+        </p>
+        <div class="method-highlight">
+          <strong>Connected Speech Mastery:</strong> Unlock why native speakers sound fast
+          and learn to speak with their same natural rhythm.
+        </div>
+      </div>
+
+      <!-- Method 4 -->
+      <div class="method-card">
+        <div class="method-top">
+          <span class="method-num">04</span>
+          <span class="method-badge">Permanent Memory</span>
+        </div>
+        <div class="method-icon">🧠</div>
+        <h3>Smart Spaced Repetition (SRS)</h3>
+        <p>
+          Memorizing is exhausting when you have a busy life. Our online Spaced Repetition
+          system has your custom daily cards pre-planned. It tests your memory right before
+          you're about to forget, locking words, audio, and sentences into permanent recall in
+          just 10–15 minutes a day.
+        </p>
+        <div class="method-highlight">
+          <strong>Pre-Planned Retention:</strong> Review on your phone whenever you're free,
+          and never lose vocabulary again.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- The Daily Workflow / How It Works -->
+<section class="how-it-works">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Daily Routine</span>
+      <h2>What Learning With Me Looks Like</h2>
+      <p class="subtitle">
+        Tailored for busy schedules. No classroom commutes or rigid hours.
+        Practice through your favorite messaging app when you have time.
+      </p>
+    </div>
+
+    <div class="workflow-grid">
+      <!-- Step 1 -->
+      <div class="workflow-card">
+        <div class="step-circle">1</div>
+        <div class="workflow-platform">WhatsApp or Google Chat</div>
+        <h3>Daily Vocal Tasks & Direct Audio Feedback</h3>
+        <p>
+          Every day, I give you a focused speaking or listening task. You send me your
+          voice recordings directly on WhatsApp or Google Chat. I personally listen to your
+          audio, critique your pronunciation, and guide your phrasing right on the spot.
+        </p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="workflow-card">
+        <div class="step-circle">2</div>
+        <div class="workflow-platform">Online SRS Web App</div>
+        <h3>Daily Micro-Reviews (5–10 Minutes)</h3>
+        <p>
+          Open your pre-planned deck whenever you have a quick break—during your morning
+          coffee, commute, or lunch. The system handles the repetition schedule automatically,
+          so review takes only minutes a day.
+        </p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="workflow-card">
+        <div class="step-circle">3</div>
+        <div class="workflow-platform">1-on-1 Video Call</div>
+        <h3>Milestone Video Conversations</h3>
+        <p>
+          Put your skills to the test in real conversations. At the end of each milestone
+          (such as 30 days), we hop on a live 1-on-1 video call where we talk freely and you
+          witness your own speaking transformation firsthand.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Decks Lead Magnet / Teaser Banner -->
+<section class="decks-teaser">
+  <div class="container">
+    <div class="teaser-card">
+      <div class="teaser-content">
+        <span class="teaser-tag">Self-Study Library</span>
+        <h2>Looking for Pre-Built Flashcard Decks?</h2>
+        <p>
+          Browse our high-retention Anki decks loaded with native audio, real-life
+          context, and pronunciation guides to supercharge your vocabulary on your own time.
+        </p>
+        <a routerLink="/decks" class="btn-secondary-white">Browse All Decks →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / Direct WhatsApp Chat Section -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-card">
+      <div class="contact-header">
+        <span class="section-tag">Direct Access</span>
+        <h2>Chat Directly With Mahefasoa</h2>
+        <p class="subtitle">
+          No automated bots. No sales reps. Message me directly on WhatsApp to
+          discuss your goals, ask questions, and set up your quick 1-on-1 diagnostic call.
+        </p>
+      </div>
+
+      <div class="whatsapp-box">
+        <div class="coach-badge">
+          <div class="coach-avatar">M</div>
+          <div class="coach-details">
+            <strong>Mahefasoa</strong>
+            <span class="online-indicator"><span class="green-dot"></span> Ready to chat on WhatsApp</span>
+          </div>
+        </div>
+
+        <div class="quick-config">
+          <label for="goal-select">What is your primary goal or current level?</label>
+          <select id="goal-select" [(ngModel)]="challenge">
+            <option *ngFor="let item of challenges" [value]="item.value">
+              {{ item.label }}
+            </option>
+          </select>
+        </div>
+
+        <div class="quick-config">
+          <label for="name-input">Your Name (Optional)</label>
+          <input
+            type="text"
+            id="name-input"
+            [(ngModel)]="name"
+            placeholder="e.g. Alex"
+          />
+        </div>
+
+        <div class="message-preview">
+          <span class="preview-title">Pre-filled WhatsApp Message:</span>
+          <p class="preview-text">
+            "Hi Mahefasoa! I saw your website and would love to chat about improving my English.<span *ngIf="name"> My name is {{ name }}.</span> My goal is: <strong>{{ getGoalLabel() }}</strong>."
+          </p>
+        </div>
+
+        <button (click)="openWhatsApp()" class="btn-whatsapp-large">
+          <span class="wa-icon">💬</span> Open WhatsApp & Send Message
+        </button>
+
+        <div class="whatsapp-note">
+          <span>⚡ Direct communication • 100% Free diagnostic chat</span>
+        </div>
+      </div>
+
+      <div class="direct-contact">
+        <span>Don't use WhatsApp? Reach out directly via email:</span>
+        <a href="mailto:hello@english.with.mahefasoa@gmail.com">
+          hello@english.with.mahefasoa@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Floating WhatsApp Action Bubble -->
+<button (click)="openWhatsApp()" class="floating-whatsapp" title="Chat with Mahefasoa on WhatsApp">
+  <span class="floating-icon">💬</span>
+  <span class="floating-text">Chat with Mahefasoa</span>
+</button>

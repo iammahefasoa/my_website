@@ -1,0 +1,78 @@
+@use "./variables" as *;
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  background: #ffffff;
+}
+
+.preview {
+  padding: 80px 40px;
+  text-align: center;
+  background: #f9f9f9;
+}
+@media (max-width: 600px) {
+  .preview {
+    padding: 40px 15px;
+  }
+}
+
+.preview-img {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 35px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+@media (max-width: 600px) {
+  .preview-image {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 40px;
+}
+@media (max-width: 900px) {
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+.step p {
+  max-width: 260px;
+  margin: auto;
+}
+.step {
+  max-width: 250px;
+}
+
+.step h3 {
+  color: $primary;
+}
+
+.system {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.logo {
+  width: 280px;
+  margin-bottom: 25px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 900px) {
+  .logo {
+    width: 140px;
+  }
+}

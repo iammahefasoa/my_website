@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <a routerLink="/" class="logo">
+      <img src="assets/logo.png" alt="English With Mahefasoa" />
+    </a>
+
+    <div class="nav-toggle" (click)="toggleMenu()">☰</div>
+    <div class="nav-links" [class.active]="menuOpen">
+      <a routerLink="/" (click)="closeMenu()">Home</a>
+      <a routerLink="/decks" (click)="closeMenu()">Decks</a>
+      <a routerLink="/" fragment="contact" (click)="closeMenu()">Contact</a>
+    </div>
+
+    <a routerLink="/" fragment="contact" class="nav-cta"> Chat on WhatsApp </a>
+  </div>
+</nav>
